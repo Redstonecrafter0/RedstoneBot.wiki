@@ -1,1 +1,5 @@
-Welcome to the RedstoneBot wiki!
+Willkommen in der RedstoneBot wiki.
+
+# User Level:
+
+# Commands:

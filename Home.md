@@ -1,5 +1,5 @@
 Willkommen in der RedstoneBot wiki.
 
-# User Level:
+# User Level
 
-# Commands:
+# Commands

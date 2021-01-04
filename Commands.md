@@ -107,7 +107,7 @@ Zeigt die Anzahl der Bots auf dem Discord Server an.
 
 # !support
 Dieser Command benötigt das Level Default.
-Mit diesem Command wird man zum Support Discord Server eingeladen.
+Mit diesem Command wird man zum [Support Discord Server](https://discord.gg/aZKuas4) eingeladen.
 
 # !tictactoe
 Dieser Command benötigt das Level Default.
